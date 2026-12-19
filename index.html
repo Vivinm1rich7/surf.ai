@@ -231,6 +231,7 @@
       }
 
       .brand span { display: none; }
+
       .side-button, .chat-link {
         padding: 10px 4px;
         text-align: center;
@@ -345,7 +346,7 @@
       const pending = addMessage("assistant", "Thinking…");
 
       try {
-        const response = await fetch("/api/chat", {
+        const response = await fetch("https://surf-ai-ke23.onrender.com/api/chat", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
